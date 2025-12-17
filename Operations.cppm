@@ -545,9 +545,9 @@ struct search_within_bst
     ///////////////////////// TO-DO (20) //////////////////////////////
       /// Write the lines of code to search for the object within "my_bst" with a key matching "target_key".  Return a pointer to that
       /// object immediately upon finding it, or a null pointer when you know the object is not in the container.
-    auto it = my_bst.find( target_key );
-    if ( it != my_bst.end() ) {
-      return &it->second;
+    auto itr = my_bst.find( target_key );
+    if ( itr != my_bst.end() ) {
+      return &itr->second;
     }
     return nullptr;
     /////////////////////// END-TO-DO (20) ////////////////////////////
@@ -574,9 +574,9 @@ struct search_within_hash_table
     ///////////////////////// TO-DO (21) //////////////////////////////
       /// Write the lines of code to search for the object within "my_hash_table" with a key matching "target_key".  Return a pointer to
       /// that object immediately upon finding it, or a null pointer when you know the object is not in the container.
-    auto it = my_hash_table.find( target_key );
-    if ( it != my_hash_table.end() ) {
-      return &it->second;
+    auto itr = my_hash_table.find( target_key );
+    if ( itr != my_hash_table.end() ) {
+      return &itr->second;
     }
     return nullptr;
     /////////////////////// END-TO-DO (21) ////////////////////////////
